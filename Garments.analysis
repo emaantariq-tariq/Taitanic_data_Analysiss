@@ -1,0 +1,49 @@
+# Garment Data Analysis - BUGATTI Men Pants
+
+Customer: BUGATTI
+Style: MEN PANTS denim
+Order No: 3200-006600-BLK R1
+Company: Diamond Fabric Ltd
+
+## Size Chart Analysis
+
+Sizes available are 30 to 44.
+
+| Measurement | Size 30 | Size 34 | Size 38 | Size 44 |
+| --- | --- | --- | --- | --- |
+| 1/2 WAIST | 40.8 | 46.3 | 51.8 | 60.1 |
+| 1/2 HIP | 54.3 | 59.5 | 64.4 | 70.9 |
+| THIGH AT CROTCH | 32.9 | 36.1 | 39.1 | 43.1 |
+| BOTTOM WIDTH | 18.8 | 19.6 | 20.4 | 21.3 |
+| INSEAM 32 | 83.6 | 83.6 | 83.6 | 83.6 |
+
+## Main Findings
+
+1. As waist size increases, hip and thigh also increase.
+2. Inseam length is same for all sizes, only width changes.
+3. Bottom width increases slowly, from 18.8 to 21.3.
+4. Back pocket width is 17.4 in small sizes and 20.6 in big sizes 40 to 44.
+
+## PPM Comments Analysis
+
+Total comments were given in 2 sections:
+
+### Back Section
+- CB loop distance from seam should be even top to bottom
+- CB loop top side bartack after wash required
+- 5mm facing required in twin back panel
+- Serge back pocket before attachment
+
+### Front Section
+- J-shape APS
+- Security stitch required at front pocket bag
+- Inner facing margin should not be visible
+- Front pocket set 8mm margin from inside
+- Fray should be avoided from inside
+- Coin pocket position below facing pleat 1.5cm and from side 2.8cm
+- Puckering at front scoop not acceptable
+- Fusing used top facing and bottom facing
+- Crotch area neat and clean
+
+## Conclusion
+Most PPM comments are about front pocket, facing and neatness. This shows front section needs more attention in production than back section.
